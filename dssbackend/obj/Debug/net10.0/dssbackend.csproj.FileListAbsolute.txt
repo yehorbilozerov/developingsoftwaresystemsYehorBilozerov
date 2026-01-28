@@ -1,0 +1,14 @@
+/Users/yehorbilozerov/RiderProjects/dssbackend/dssbackend/obj/Debug/net10.0/dssbackend.GeneratedMSBuildEditorConfig.editorconfig
+/Users/yehorbilozerov/RiderProjects/dssbackend/dssbackend/obj/Debug/net10.0/dssbackend.AssemblyInfoInputs.cache
+/Users/yehorbilozerov/RiderProjects/dssbackend/dssbackend/obj/Debug/net10.0/dssbackend.AssemblyInfo.cs
+/Users/yehorbilozerov/RiderProjects/dssbackend/dssbackend/obj/Debug/net10.0/dssbackend.csproj.CoreCompileInputs.cache
+/Users/yehorbilozerov/RiderProjects/dssbackend/dssbackend/bin/Debug/net10.0/dssbackend
+/Users/yehorbilozerov/RiderProjects/dssbackend/dssbackend/bin/Debug/net10.0/dssbackend.deps.json
+/Users/yehorbilozerov/RiderProjects/dssbackend/dssbackend/bin/Debug/net10.0/dssbackend.runtimeconfig.json
+/Users/yehorbilozerov/RiderProjects/dssbackend/dssbackend/bin/Debug/net10.0/dssbackend.dll
+/Users/yehorbilozerov/RiderProjects/dssbackend/dssbackend/bin/Debug/net10.0/dssbackend.pdb
+/Users/yehorbilozerov/RiderProjects/dssbackend/dssbackend/obj/Debug/net10.0/dssbackend.dll
+/Users/yehorbilozerov/RiderProjects/dssbackend/dssbackend/obj/Debug/net10.0/refint/dssbackend.dll
+/Users/yehorbilozerov/RiderProjects/dssbackend/dssbackend/obj/Debug/net10.0/dssbackend.pdb
+/Users/yehorbilozerov/RiderProjects/dssbackend/dssbackend/obj/Debug/net10.0/dssbackend.genruntimeconfig.cache
+/Users/yehorbilozerov/RiderProjects/dssbackend/dssbackend/obj/Debug/net10.0/ref/dssbackend.dll
