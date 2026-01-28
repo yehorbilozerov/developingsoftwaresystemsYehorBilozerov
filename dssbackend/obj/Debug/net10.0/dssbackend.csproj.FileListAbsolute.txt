@@ -12,3 +12,4 @@
 /Users/yehorbilozerov/RiderProjects/dssbackend/dssbackend/obj/Debug/net10.0/dssbackend.pdb
 /Users/yehorbilozerov/RiderProjects/dssbackend/dssbackend/obj/Debug/net10.0/dssbackend.genruntimeconfig.cache
 /Users/yehorbilozerov/RiderProjects/dssbackend/dssbackend/obj/Debug/net10.0/ref/dssbackend.dll
+/Users/yehorbilozerov/RiderProjects/dssbackend/dssbackend/obj/Debug/net10.0/dssbackend.sourcelink.json

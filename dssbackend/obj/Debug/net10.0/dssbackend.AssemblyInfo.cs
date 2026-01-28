@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("dssbackend")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a93f8d308e291aa9a723c28fe094db38eaf52234")]
 [assembly: System.Reflection.AssemblyProductAttribute("dssbackend")]
 [assembly: System.Reflection.AssemblyTitleAttribute("dssbackend")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
